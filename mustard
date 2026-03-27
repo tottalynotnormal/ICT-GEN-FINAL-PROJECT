@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>W3.CSS Pizza Template - Fixed</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic+SC">
+<style>
+body, html {height: 100%}
+body,h1,h2,h3,h4,h5,h6 {font-family: "Amatic SC", sans-serif}
+.menu {display: none}
+.bgimg {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://www.w3schools.com/w3images/pizza.jpg");
+  min-height: 90%;
+}
+/* This makes sure the pointer looks like a hand when hovering over tabs */
+.tablink { cursor: pointer; }
+</style>
+</head>
+<body>
+
+<div class="w3-top w3-hide-small">
+  <div class="w3-bar w3-xlarge w3-black w3-opacity w3-hover-opacity-off" id="myNavbar">
+    <a href="#" class="w3-bar-item w3-button">HOME</a>
+    <a href="#menu" class="w3-bar-item w3-button">MENU</a>
+    <a href="#about" class="w3-bar-item w3-button">ABOUT</a>
+    <a href="#myMap" class="w3-bar-item w3-button">CONTACT</a>
+  </div>
+</div>
+  
+<header class="bgimg w3-display-container w3-grayscale-min" id="home">
+  <div class="w3-display-bottomleft w3-padding">
+    <span class="w3-tag w3-xlarge">Open from 10am to 12pm</span>
+  </div>
+  <div class="w3-display-middle w3-center">
+    <span class="w3-text-white w3-hide-small" style="font-size:100px">thin<br>CRUST PIZZA</span>
+    <span class="w3-text-white w3-hide-large w3-hide-medium" style="font-size:60px"><b>thin<br>CRUST PIZZA</b></span>
+    <p><a href="#menu" class="w3-button w3-xxlarge w3-black">Let me see the menu</a></p>
+  </div>
+</header>
+
+<div class="w3-container w3-black w3-padding-64 w3-xxlarge" id="menu">
+  <div class="w3-content">
+  
+    <h1 class="w3-center w3-jumbo" style="margin-bottom:64px">THE MENU</h1>
+    <div class="w3-row w3-center w3-border w3-border-dark-grey">
+      <div class="w3-col s4 tablink w3-padding-large w3-hover-red" onclick="openMenu(event, 'Pizza')" id="defaultTab">Pizza</div>
+      <div class="w3-col s4 tablink w3-padding-large w3-hover-red" onclick="openMenu(event, 'Pasta')">Salads</div>
+      <div class="w3-col s4 tablink w3-padding-large w3-hover-red" onclick="openMenu(event, 'Starter')">Starter</div>
+    </div>
+
+    <div id="Pizza" class="w3-container menu w3-padding-32 w3-white">
+      <h1><b>rotten cheese</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$50</span></h1>
+      <p class="w3-text-grey">cooked by gordan himself</p>
+      <hr>
+      <h1><b>67</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$67</span></h1>
+      <p class="w3-text-grey">67</p>
+      <hr>
+      <h1><b>Meat Town</b> <span class="w3-tag w3-red w3-round">Hot!</span><span class="w3-right w3-tag w3-dark-grey w3-round">$100k</span></h1>
+      <p class="w3-text-grey">Fresh tomatoes, mozzarella, hot pepperoni, hot sausage, beef, chicken</p>
+    </div>
+
+    <div id="Pasta" class="w3-container menu w3-padding-32 w3-white">
+      <h1><b>Lasagna</b> <span class="w3-tag w3-grey w3-round">Popular</span> <span class="w3-right w3-tag w3-dark-grey w3-round">$100m</span></h1>
+      <p class="w3-text-grey">Special sauce, mozzarella, parmesan, ground beef</p>
+      <hr>
+      <h1><b>Ravioli</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$10</span></h1>
+      <p class="w3-text-grey">Ravioli filled with cheese</p>
+    </div>
+
+    <div id="Starter" class="w3-container menu w3-padding-32 w3-white">
+      <h1><b>soup</b> <span class="w3-tag w3-grey w3-round">Seasonal</span><span class="w3-right w3-tag w3-dark-grey w3-round">$100b</span></h1>
+      <p class="w3-text-grey">Ask the waiter</p>
+      <hr>
+      <h1><b>Bruschetta</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$200</span></h1>
+      <p class="w3-text-grey">Bread with pesto, tomatoes, onion, garlic</p>
+    </div><br>
+
+  </div>
+</div>
+
+<div class="w3-container w3-padding-64 w3-red w3-grayscale w3-xlarge" id="about">
+  <div class="w3-content">
+    <h1 class="w3-center w3-jumbo" style="margin-bottom:64px">About</h1>
+    <p>The Pizza Restaurant was founded by Mr. Italiano. We are proud of our interiors.</p>
+    <p><strong>The Chef?</strong> Mr. Italiano himself<img src="https://www.w3schools.com/w3images/chef.jpg" style="width:150px" class="w3-circle w3-right" alt="Chef"></p>
+    <img src="https://www.w3schools.com/w3images/onepage_restaurant.jpg" style="width:100%" class="w3-margin-top w3-margin-bottom" alt="Restaurant">
+  </div>
+</div>
+
+<img src="https://www.w3schools.com/w3images/map.jpg" class="w3-image w3-greyscale" style="width:100%;" id="myMap">
+
+<footer class="w3-center w3-black w3-padding-48 w3-xxlarge">
+  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank" class="w3-hover-text-green">w3.css</a></p>
+</footer>
+
+<script>
+function openMenu(evt, menuName) {
+  var i, x, tablinks;
+  
+  // Hide all elements with class="menu"
+  x = document.getElementsByClassName("menu");
+  for (i = 0; i < x.length; i++) {
+     x[i].style.display = "none";
+  }
+  
+  // Remove "w3-red" class from all tablinks
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < tablinks.length; i++) {
+     tablinks[i].className = tablinks[i].className.replace(" w3-red", "");
+  }
+  
+  // Show the specific menu, and add the "w3-red" class to the clicked tab
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.className += " w3-red";
+}
+
+// Click the default tab to start
+document.getElementById("defaultTab").click();
+</script>
+
+</body>
+</html>
