@@ -54,7 +54,7 @@ body,h1,h2,h3,h4,h5,h6 {font-family: "Amatic SC", sans-serif}
 
     <div id="Pizza" class="w3-container menu w3-padding-32 w3-white">
       <h1><b>rotten cheese</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$50</span></h1>
-      <p class="w3-text-grey">cooked by gordan himself</p>
+      <p class="w3-text-grey">cooked by gordan himself </p>
       <hr>
       <h1><b>67</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$67</span></h1>
       <p class="w3-text-grey">67</p>
@@ -121,6 +121,13 @@ function openMenu(evt, menuName) {
 // Click the default tab to start
 document.getElementById("defaultTab").click();
 </script>
+
+<form action="save.php" method="POST">
+  <input type="text" name="name" placeholder="Your Name"><br>
+  <input type="email" name="email" placeholder="Your Email"><br>
+  <textarea name="message" placeholder="Message"></textarea><br>
+  <button type="submit">Send</button>
+</form>
 
 </body>
 </html>
